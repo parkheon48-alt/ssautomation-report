@@ -1,0 +1,10 @@
+test_invalid_progress (test_app.TestAnalysis.test_invalid_progress) ... ok
+test_invalid_status (test_app.TestAnalysis.test_invalid_status) ... ok
+test_outputs (test_app.TestAnalysis.test_outputs) ... ok
+test_sample (test_app.TestAnalysis.test_sample) ... ok
+test_zero_saving (test_app.TestAnalysis.test_zero_saving) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
